@@ -1,0 +1,16 @@
+ESPAÑOL FÁCIL
+
+ARCHIVOS
+- index.html: página web
+- styles.css: diseño y estilos
+
+CÓMO ABRIR
+1. Extrae la carpeta espanol-facil del archivo ZIP.
+2. Abre la carpeta en Visual Studio Code.
+3. Comprueba que index.html y styles.css están juntos.
+4. Abre index.html en el navegador, o usa Live Server desde VS Code.
+
+IMPORTANTE
+Esta entrega contiene la interfaz HTML y CSS. Los botones, el registro, el ranking real,
+el contador de visitas y las funciones de IA todavía necesitan JavaScript y/o un servicio
+de backend para funcionar de verdad.
